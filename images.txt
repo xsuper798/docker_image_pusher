@@ -1,1 +1,1 @@
-dhi.io/elasticsearch:8.19.26-debian13
+elasticsearch:8.19.26
