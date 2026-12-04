@@ -1,1 +1,1 @@
-gitlab/gitlab-ce:19.5.6-ce.0
+dhi.io/elasticsearch:8
