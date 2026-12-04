@@ -1,1 +1,1 @@
-elasticsearch:8.19.26
+Kibana:8.19.26
